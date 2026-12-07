@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>وسام الحجاز | خدمات متكاملة بثقة حجازية</title>
+  <meta name="description" content="مؤسسة وسام الحجاز: الصيانة والتشغيل، الجولات السياحية، تأمين العمالة والعاملات، وخدمات الاسترداد.">
+  <meta name="theme-color" content="#0B1A33">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="../../shared/switcher.css">
+</head>
+<body>
+
+<!-- ===== Icon sprite ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-logo" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6"><rect x="11" y="11" width="26" height="26" rx="3"/><rect x="11" y="11" width="26" height="26" rx="3" transform="rotate(45 24 24)"/></g><circle cx="24" cy="24" r="5.5" fill="currentColor"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-refund" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.64-6.36L3 8"/><path d="M3 3v5h5"/><path d="M12 7.5v9M14.5 9.6c0-.9-1.1-1.6-2.5-1.6s-2.5.7-2.5 1.6 1.1 1.4 2.5 1.8 2.5.9 2.5 1.8-1.1 1.7-2.5 1.7-2.5-.8-2.5-1.7"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+</svg>
+
+<!-- ===== Demo bar ===== -->
+<div class="demo-bar" id="demoBar">
+  <span data-i18n="demo">نسخة عرض (v0.3 · التصميم الكلاسيكي): الصور والأرقام وبيانات التواصل تجريبية</span>
+  <button class="demo-bar__close" aria-label="إغلاق" data-close-demo><svg class="icon"><use href="#i-x"/></svg></button>
+</div>
+
+<!-- ===== Header ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="brand" aria-label="وسام الحجاز">
+      <svg class="brand__mark"><use href="#i-logo"/></svg>
+      <span class="brand__text">
+        <strong data-i18n="brand">وسام الحجاز</strong>
+        <small data-i18n="brandSub">خدمات متكاملة</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="#services" data-i18n="navServices">خدماتنا</a>
+      <a href="#tours" data-i18n="navTours">الجولات</a>
+      <a href="#why" data-i18n="navWhy">لماذا نحن</a>
+      <a href="#reviews" data-i18n="navReviews">آراء العملاء</a>
+      <a href="#contact" data-i18n="navContact">تواصل معنا</a>
+      <a href="#request" class="btn btn--gold nav__cta" data-i18n="ctaRequest">اطلب خدمة</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="lang-btn" id="langBtn" aria-label="Change language">
+        <svg class="icon"><use href="#i-globe"/></svg><span id="langLabel">EN</span>
+      </button>
+      <a href="#request" class="btn btn--gold btn--sm header__cta" data-i18n="ctaRequest">اطلب خدمة</a>
+      <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false" aria-controls="nav">
+        <svg class="icon icon--open"><use href="#i-menu"/></svg>
+        <svg class="icon icon--close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== Hero (interactive service switcher) ===== -->
+<section class="hero" id="hero" data-service="0">
+  <div class="hero__bg" aria-hidden="true">
+    <img class="is-active" src="../../shared/img/electrician.jpg" alt="">
+    <img src="../../shared/img/madinah.jpg" alt="" loading="lazy">
+    <img src="../../shared/img/cleaning.jpg" alt="" loading="lazy">
+    <img src="../../shared/img/handshake.jpg" alt="" loading="lazy">
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__pattern" aria-hidden="true"></div>
+
+  <div class="container hero__content">
+    <span class="hero__eyebrow"><svg class="icon"><use href="#i-logo"/></svg><span data-i18n="heroEyebrow">مؤسسة وسام الحجاز · خدمات متكاملة بثقة حجازية</span></span>
+    <div class="hero__swap" id="heroSwap">
+      <h1 class="hero__title" id="heroTitle">صيانة وتشغيل <span class="accent">بلا انقطاع</span></h1>
+      <p class="hero__text" id="heroText">فرق فنية مؤهلة لصيانة وتشغيل المنازل والمنشآت والمجمعات، بعقود دورية واستجابة سريعة.</p>
+    </div>
+    <div class="hero__cta">
+      <a href="#request" class="btn btn--gold btn--lg" id="heroCta"><span data-i18n="heroCta">اطلب الخدمة الآن</span><svg class="icon flip"><use href="#i-arrow"/></svg></a>
+      <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="btn btn--ghost btn--lg"><svg class="icon icon--fill"><use href="#i-wa"/></svg><span data-i18n="heroWa">تواصل واتساب</span></a>
+    </div>
+
+    <div class="dock" role="tablist" aria-label="الخدمات">
+      <button class="dock__item is-active" role="tab" style="--c:var(--c-maint)" data-idx="0">
+        <span class="dock__icon"><svg class="icon"><use href="#i-wrench"/></svg></span>
+        <span><span class="dock__title" data-i18n="s1">الصيانة والتشغيل</span><span class="dock__sub" data-i18n="s1sub">منازل · منشآت · مجمعات</span></span>
+        <span class="dock__bar"><span></span></span>
+      </button>
+      <button class="dock__item" role="tab" style="--c:var(--c-tours)" data-idx="1">
+        <span class="dock__icon"><svg class="icon"><use href="#i-compass"/></svg></span>
+        <span><span class="dock__title" data-i18n="s2">الجولات السياحية</span><span class="dock__sub" data-i18n="s2sub">المدينة · جدة · الطائف</span></span>
+        <span class="dock__bar"><span></span></span>
+      </button>
+      <button class="dock__item" role="tab" style="--c:var(--c-labor)" data-idx="2">
+        <span class="dock__icon"><svg class="icon"><use href="#i-users"/></svg></span>
+        <span><span class="dock__title" data-i18n="s3">تأمين العمالة والعاملات</span><span class="dock__sub" data-i18n="s3sub">منزلية · مهنية</span></span>
+        <span class="dock__bar"><span></span></span>
+      </button>
+      <button class="dock__item" role="tab" style="--c:var(--c-refund)" data-idx="3">
+        <span class="dock__icon"><svg class="icon"><use href="#i-refund"/></svg></span>
+        <span><span class="dock__title" data-i18n="s4">خدمات الاسترداد</span><span class="dock__sub" data-i18n="s4sub">متابعة · شفافية</span></span>
+        <span class="dock__bar"><span></span></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Stats ===== -->
+<section class="stats">
+  <div class="container stats__grid">
+    <div class="stat" data-reveal><strong><span data-count="1200">0</span>+</strong><span data-i18n="stat1">عميل يثق بنا</span></div>
+    <div class="stat" data-reveal><strong><span data-count="850">0</span>+</strong><span data-i18n="stat2">عامل وعاملة تم تأمينهم</span></div>
+    <div class="stat" data-reveal><strong><span data-count="300">0</span>+</strong><span data-i18n="stat3">جولة سياحية منظّمة</span></div>
+    <div class="stat" data-reveal><strong><span data-count="10">0</span></strong><span data-i18n="stat4">سنوات من الخبرة</span></div>
+  </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section class="section" id="services">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <span class="kicker" data-i18n="servKicker">خدماتنا</span>
+      <h2 data-i18n="servTitle">أربع خدمات… وجهة واحدة تثق بها</h2>
+      <p data-i18n="servText">نجمع لك أهم الخدمات تحت سقف واحد، بفريق محترف وإجراءات واضحة من أول تواصل حتى إنجاز الخدمة.</p>
+    </header>
+
+    <div class="services">
+      <article class="svc" style="--c:var(--c-maint)" data-reveal>
+        <div class="svc__media"><img src="../../shared/img/bathroom.jpg" alt="" loading="lazy"><span class="svc__icon"><svg class="icon"><use href="#i-wrench"/></svg></span></div>
+        <div class="svc__body">
+          <h3 data-i18n="s1">الصيانة والتشغيل</h3>
+          <p data-i18n="s1desc">صيانة وقائية وطارئة وتشغيل كامل للمنشآت، بفنيين معتمدين وقطع غيار أصلية.</p>
+          <ul class="checks">
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s1f1">كهرباء، سباكة، تكييف ودهانات</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s1f2">عقود صيانة دورية للمنشآت والمجمعات</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s1f3">تشغيل ونظافة المباني</span></li>
+          </ul>
+          <a href="#request" class="svc__link" data-pick="maint"><span data-i18n="orderNow">اطلب الآن</span><svg class="icon flip"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="svc" style="--c:var(--c-tours)" data-reveal>
+        <div class="svc__media"><img src="../../shared/img/jeddah.jpg" alt="" loading="lazy"><span class="svc__icon"><svg class="icon"><use href="#i-compass"/></svg></span></div>
+        <div class="svc__body">
+          <h3 data-i18n="s2">الجولات السياحية</h3>
+          <p data-i18n="s2desc">جولات منظّمة لاكتشاف معالم الحجاز وتاريخه، مع مرشدين محترفين ونقل مريح.</p>
+          <ul class="checks">
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s2f1">جولات المدينة المنورة ومعالمها</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s2f2">جدة التاريخية والكورنيش</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s2f3">الطائف: الهدا والشفا</span></li>
+          </ul>
+          <a href="#tours" class="svc__link"><span data-i18n="seePackages">شاهد الباقات</span><svg class="icon flip"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="svc" style="--c:var(--c-labor)" data-reveal>
+        <div class="svc__media"><img src="../../shared/img/cleaning.jpg" alt="" loading="lazy"><span class="svc__icon"><svg class="icon"><use href="#i-users"/></svg></span></div>
+        <div class="svc__body">
+          <h3 data-i18n="s3">تأمين العمالة والعاملات</h3>
+          <p data-i18n="s3desc">عمالة منزلية ومهنية مدرَّبة، بعقود نظامية وإجراءات سريعة وواضحة.</p>
+          <ul class="checks">
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s3f1">عاملات منزليات بعقود نظامية</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s3f2">عمالة مهنية للمنشآت والشركات</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s3f3">ضمان استبدال خلال فترة التجربة</span></li>
+          </ul>
+          <a href="#request" class="svc__link" data-pick="labor"><span data-i18n="orderNow">اطلب الآن</span><svg class="icon flip"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <!-- TODO: وصف خدمة الاسترداد مؤقت، يُعدَّل بعد توضيح نطاق الخدمة -->
+      <article class="svc" style="--c:var(--c-refund)" data-reveal>
+        <div class="svc__media"><img src="../../shared/img/documents.jpg" alt="" loading="lazy"><span class="svc__icon"><svg class="icon"><use href="#i-refund"/></svg></span></div>
+        <div class="svc__body">
+          <h3 data-i18n="s4">خدمات الاسترداد</h3>
+          <p data-i18n="s4desc">نتابع إجراءات الاسترداد نيابةً عنك باحترافية وشفافية حتى استلام مستحقاتك.</p>
+          <ul class="checks">
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s4f1">دراسة الطلب مجاناً</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s4f2">متابعة الإجراءات نيابةً عنك</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="s4f3">تحديثات مستمرة حتى الاستلام</span></li>
+          </ul>
+          <a href="#request" class="svc__link" data-pick="refund"><span data-i18n="orderNow">اطلب الآن</span><svg class="icon flip"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Tours ===== -->
+<section class="section section--dark" id="tours">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <span class="kicker" data-i18n="toursKicker">باقات الجولات</span>
+      <h2 data-i18n="toursTitle">اكتشف الحجاز… بعيون أهلها</h2>
+      <p data-i18n="toursText">باقات مصمّمة للعائلات والمجموعات والزوار، تشمل النقل والمرشد وأجمل المحطات.</p>
+    </header>
+
+    <div class="tours">
+      <article class="tour" data-reveal>
+        <div class="tour__media"><img src="../../shared/img/madinah.jpg" alt="" loading="lazy"><span class="tour__badge"><svg class="icon"><use href="#i-clock"/></svg><span data-i18n="fullDay">يوم كامل</span></span></div>
+        <div class="tour__body">
+          <h3 data-i18n="t1">المدينة المنورة التاريخية</h3>
+          <p data-i18n="t1d">زيارة المعالم التاريخية والمساجد الأثرية مع مرشد متخصص.</p>
+          <div class="tour__foot">
+            <div class="price"><small data-i18n="from">ابتداءً من</small><strong>249</strong><small data-i18n="sar">ر.س</small></div>
+            <a href="#request" class="btn btn--gold btn--sm" data-pick="tours" data-package="t1" data-i18n="book">احجز</a>
+          </div>
+        </div>
+      </article>
+      <article class="tour tour--featured" data-reveal>
+        <span class="tour__ribbon" data-i18n="mostWanted">الأكثر طلباً</span>
+        <div class="tour__media"><img src="../../shared/img/jeddah.jpg" alt="" loading="lazy"><span class="tour__badge"><svg class="icon"><use href="#i-clock"/></svg><span data-i18n="halfDay">نصف يوم</span></span></div>
+        <div class="tour__body">
+          <h3 data-i18n="t2">جدة التاريخية والكورنيش</h3>
+          <p data-i18n="t2d">جولة في البلد ورواشينها العريقة، وختامها على كورنيش جدة.</p>
+          <div class="tour__foot">
+            <div class="price"><small data-i18n="from">ابتداءً من</small><strong>149</strong><small data-i18n="sar">ر.س</small></div>
+            <a href="#request" class="btn btn--gold btn--sm" data-pick="tours" data-package="t2" data-i18n="book">احجز</a>
+          </div>
+        </div>
+      </article>
+      <article class="tour" data-reveal>
+        <div class="tour__media"><img src="../../shared/img/taif.jpg" alt="" loading="lazy"><span class="tour__badge"><svg class="icon"><use href="#i-clock"/></svg><span data-i18n="fullDay">يوم كامل</span></span></div>
+        <div class="tour__body">
+          <h3 data-i18n="t3">الطائف: الهدا والشفا</h3>
+          <p data-i18n="t3d">أجواء الجبال ومزارع الورد الطائفي والإطلالات الساحرة.</p>
+          <div class="tour__foot">
+            <div class="price"><small data-i18n="from">ابتداءً من</small><strong>299</strong><small data-i18n="sar">ر.س</small></div>
+            <a href="#request" class="btn btn--gold btn--sm" data-pick="tours" data-package="t3" data-i18n="book">احجز</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== How it works ===== -->
+<section class="section">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <span class="kicker" data-i18n="howKicker">كيف نعمل</span>
+      <h2 data-i18n="howTitle">خدمتك في ثلاث خطوات</h2>
+    </header>
+    <ol class="steps">
+      <li class="step" data-reveal><span class="step__num">1</span><h3 data-i18n="h1">اختر الخدمة</h3><p data-i18n="h1d">حدّد الخدمة التي تحتاجها من خدماتنا الأربع.</p></li>
+      <li class="step" data-reveal><span class="step__num">2</span><h3 data-i18n="h2">أرسل طلبك</h3><p data-i18n="h2d">املأ نموذجاً قصيراً أو راسلنا عبر واتساب.</p></li>
+      <li class="step" data-reveal><span class="step__num">3</span><h3 data-i18n="h3">نتواصل وننجز</h3><p data-i18n="h3d">يتواصل معك فريقنا بسرعة ويبدأ التنفيذ.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== Why us ===== -->
+<section class="section section--sand" id="why">
+  <div class="container why">
+    <div class="why__media" data-reveal>
+      <img class="why__img1" src="../../shared/img/team.jpg" alt="" loading="lazy">
+      <img class="why__img2" src="../../shared/img/electrician.jpg" alt="" loading="lazy">
+      <div class="why__seal"><svg class="icon"><use href="#i-logo"/></svg><strong data-i18n="seal">ثقة حجازية</strong></div>
+    </div>
+    <div class="why__content">
+      <span class="kicker kicker--start" data-i18n="whyKicker">لماذا وسام الحجاز؟</span>
+      <h2 data-i18n="whyTitle">لأن رضاك هو المعيار الوحيد</h2>
+      <div class="features">
+        <div class="feature" data-reveal><span class="feature__icon"><svg class="icon"><use href="#i-shield"/></svg></span><div><h3 data-i18n="w1">مرخّصة ونظامية</h3><p data-i18n="w1d">نعمل وفق الأنظمة المعتمدة وبعقود واضحة تحفظ حقوقك.</p></div></div>
+        <div class="feature" data-reveal><span class="feature__icon"><svg class="icon"><use href="#i-bolt"/></svg></span><div><h3 data-i18n="w2">استجابة سريعة</h3><p data-i18n="w2d">فريق جاهز للتواصل والتنفيذ في أسرع وقت.</p></div></div>
+        <div class="feature" data-reveal><span class="feature__icon"><svg class="icon"><use href="#i-tag"/></svg></span><div><h3 data-i18n="w3">أسعار واضحة</h3><p data-i18n="w3d">عروض أسعار شفافة بدون رسوم خفية أو مفاجآت.</p></div></div>
+        <div class="feature" data-reveal><span class="feature__icon"><svg class="icon"><use href="#i-headset"/></svg></span><div><h3 data-i18n="w4">دعم متواصل</h3><p data-i18n="w4d">نتابع معك بعد الخدمة لضمان رضاك الكامل.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Request wizard ===== -->
+<section class="section section--request" id="request">
+  <div class="container request">
+    <div class="request__intro" data-reveal>
+      <span class="kicker kicker--start kicker--light" data-i18n="reqKicker">اطلب خدمتك</span>
+      <h2 data-i18n="reqTitle">طلبك جاهز في أقل من دقيقة</h2>
+      <p data-i18n="reqText">اختر الخدمة، أضف التفاصيل، وسيتواصل معك فريقنا مباشرة.</p>
+      <ul class="request__perks">
+        <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="perk1">بدون أي التزام</span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="perk2">عرض سعر مجاني</span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="perk3">بياناتك محفوظة وسرية</span></li>
+      </ul>
+    </div>
+
+    <form class="wizard" id="wizard" novalidate data-reveal>
+      <ol class="wizard__steps" aria-hidden="true">
+        <li class="is-active"><span>1</span><em data-i18n="ws1">الخدمة</em></li>
+        <li><span>2</span><em data-i18n="ws2">التفاصيل</em></li>
+        <li><span>3</span><em data-i18n="ws3">بياناتك</em></li>
+      </ol>
+
+      <!-- Step 1 -->
+      <fieldset class="wizard__pane is-active" data-step="1">
+        <legend data-i18n="q1">ما الخدمة التي تحتاجها؟</legend>
+        <div class="choices">
+          <label class="choice" style="--c:var(--c-maint)"><input type="radio" name="service" value="maint"><span class="choice__icon"><svg class="icon"><use href="#i-wrench"/></svg></span><span data-i18n="s1">الصيانة والتشغيل</span></label>
+          <label class="choice" style="--c:var(--c-tours)"><input type="radio" name="service" value="tours"><span class="choice__icon"><svg class="icon"><use href="#i-compass"/></svg></span><span data-i18n="s2">الجولات السياحية</span></label>
+          <label class="choice" style="--c:var(--c-labor)"><input type="radio" name="service" value="labor"><span class="choice__icon"><svg class="icon"><use href="#i-users"/></svg></span><span data-i18n="s3">تأمين العمالة والعاملات</span></label>
+          <label class="choice" style="--c:var(--c-refund)"><input type="radio" name="service" value="refund"><span class="choice__icon"><svg class="icon"><use href="#i-refund"/></svg></span><span data-i18n="s4">خدمات الاسترداد</span></label>
+        </div>
+        <p class="wizard__error" data-err="1" data-i18n="err1">فضلاً اختر خدمة للمتابعة</p>
+      </fieldset>
+
+      <!-- Step 2 -->
+      <fieldset class="wizard__pane" data-step="2">
+        <legend data-i18n="q2">أخبرنا بالتفاصيل</legend>
+
+        <div class="fields" data-for="maint">
+          <label class="field"><span data-i18n="fMaintType">نوع الصيانة</span>
+            <select name="maintType">
+              <option data-i18n="oElec">كهرباء</option><option data-i18n="oPlumb">سباكة</option><option data-i18n="oAc">تكييف</option><option data-i18n="oClean">نظافة وتشغيل</option><option data-i18n="oContract">عقد صيانة دوري</option>
+            </select></label>
+          <label class="field"><span data-i18n="fProp">نوع العقار</span>
+            <select name="propType"><option data-i18n="oHome">منزل / شقة</option><option data-i18n="oBiz">منشأة تجارية</option><option data-i18n="oCompound">مجمع سكني</option></select></label>
+        </div>
+
+        <div class="fields" data-for="tours">
+          <label class="field"><span data-i18n="fPackage">الباقة</span>
+            <select name="package" id="packageSel"><option value="t1" data-i18n="t1">المدينة المنورة التاريخية</option><option value="t2" data-i18n="t2">جدة التاريخية والكورنيش</option><option value="t3" data-i18n="t3">الطائف: الهدا والشفا</option><option value="custom" data-i18n="oCustom">جولة مخصّصة</option></select></label>
+          <label class="field"><span data-i18n="fPeople">عدد الأشخاص</span><input type="number" name="people" min="1" value="2" inputmode="numeric"></label>
+          <label class="field"><span data-i18n="fDate">التاريخ المفضّل</span><input type="date" name="date"></label>
+        </div>
+
+        <div class="fields" data-for="labor">
+          <label class="field"><span data-i18n="fLaborType">نوع العمالة</span>
+            <select name="laborType"><option data-i18n="oMaid">عاملة منزلية</option><option data-i18n="oDriver">سائق خاص</option><option data-i18n="oSkilled">عمالة مهنية للمنشآت</option></select></label>
+          <label class="field"><span data-i18n="fDuration">مدة العقد</span>
+            <select name="duration"><option data-i18n="oMonthly">شهري</option><option data-i18n="oYearly">سنوي</option><option data-i18n="oRecruit">استقدام</option></select></label>
+          <label class="field"><span data-i18n="fCount">العدد المطلوب</span><input type="number" name="count" min="1" value="1" inputmode="numeric"></label>
+        </div>
+
+        <div class="fields" data-for="refund">
+          <label class="field"><span data-i18n="fRefundType">نوع الاسترداد</span>
+            <select name="refundType"><option data-i18n="oRefund1">استرداد رسوم</option><option data-i18n="oRefund2">استرداد مستحقات</option><option data-i18n="oOther">أخرى</option></select></label>
+        </div>
+
+        <label class="field field--full"><span data-i18n="fCity">المدينة</span>
+          <select name="city"><option data-i18n="cJed">جدة</option><option data-i18n="cMak">مكة المكرمة</option><option data-i18n="cMed">المدينة المنورة</option><option data-i18n="cTaif">الطائف</option><option data-i18n="oOther">أخرى</option></select></label>
+        <label class="field field--full"><span data-i18n="fNotes">ملاحظات (اختياري)</span><textarea name="notes" rows="3" data-i18n-ph="phNotes" placeholder="اكتب أي تفاصيل تساعدنا في خدمتك"></textarea></label>
+      </fieldset>
+
+      <!-- Step 3 -->
+      <fieldset class="wizard__pane" data-step="3">
+        <legend data-i18n="q3">كيف نتواصل معك؟</legend>
+        <label class="field"><span data-i18n="fName">الاسم</span><input type="text" name="name" required autocomplete="name" data-i18n-ph="phName" placeholder="الاسم الكامل"></label>
+        <label class="field"><span data-i18n="fPhone">رقم الجوال</span><input type="tel" name="phone" required autocomplete="tel" inputmode="tel" dir="ltr" placeholder="05XXXXXXXX"></label>
+        <label class="field field--full"><span data-i18n="fEmail">البريد الإلكتروني (اختياري)</span><input type="email" name="email" autocomplete="email" dir="ltr" placeholder="name@email.com"></label>
+        <div class="field field--full"><span data-i18n="fPref">طريقة التواصل المفضّلة</span>
+          <div class="pills">
+            <label class="pill"><input type="radio" name="pref" value="wa" checked><span data-i18n="pWa">واتساب</span></label>
+            <label class="pill"><input type="radio" name="pref" value="call"><span data-i18n="pCall">اتصال</span></label>
+            <label class="pill"><input type="radio" name="pref" value="mail"><span data-i18n="pMail">بريد إلكتروني</span></label>
+          </div>
+        </div>
+        <p class="wizard__error" data-err="3" data-i18n="err3">فضلاً أدخل الاسم ورقم جوال صحيح</p>
+      </fieldset>
+
+      <!-- Success -->
+      <div class="wizard__done" hidden>
+        <span class="done__icon"><svg class="icon"><use href="#i-check"/></svg></span>
+        <h3 data-i18n="doneTitle">تم استلام طلبك بنجاح!</h3>
+        <p data-i18n="doneText">سيتواصل معك فريق وسام الحجاز قريباً. (نسخة عرض: لم يُرسل الطلب فعلياً)</p>
+        <a class="btn btn--wa" id="doneWa" target="_blank" rel="noopener"><svg class="icon icon--fill"><use href="#i-wa"/></svg><span data-i18n="doneWa">أكمل عبر واتساب</span></a>
+        <button type="button" class="btn btn--outline" id="wizReset" data-i18n="newReq">طلب جديد</button>
+      </div>
+
+      <div class="wizard__nav">
+        <button type="button" class="btn btn--outline" id="wizPrev" data-i18n="prev">السابق</button>
+        <button type="button" class="btn btn--navy" id="wizNext"><span data-i18n="next">التالي</span><svg class="icon flip"><use href="#i-arrow"/></svg></button>
+        <button type="submit" class="btn btn--gold" id="wizSubmit"><svg class="icon"><use href="#i-send"/></svg><span data-i18n="submit">إرسال الطلب</span></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Testimonials ===== -->
+<section class="section" id="reviews">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <span class="kicker" data-i18n="revKicker">آراء عملائنا</span>
+      <h2 data-i18n="revTitle">ثقة نعتز بها</h2>
+      <p data-i18n="revNote">آراء توضيحية لغرض العرض، وتُستبدل بآراء العملاء الحقيقية</p>
+    </header>
+    <div class="reviews">
+      <figure class="review" data-reveal>
+        <div class="stars" aria-label="5/5"><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg></div>
+        <blockquote data-i18n="r1">تعاملت معهم في عقد صيانة للعمارة، التزام بالمواعيد وشغل نظيف. أنصح فيهم بقوة.</blockquote>
+        <figcaption><span class="avatar">ف</span><span><strong data-i18n="r1n">أبو فيصل</strong><small data-i18n="r1c">جدة · الصيانة والتشغيل</small></span></figcaption>
+      </figure>
+      <figure class="review" data-reveal>
+        <div class="stars" aria-label="5/5"><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg></div>
+        <blockquote data-i18n="r2">جولة جدة التاريخية كانت تجربة رائعة للعائلة، المرشد ممتاز والتنظيم مريح.</blockquote>
+        <figcaption><span class="avatar">ع</span><span><strong data-i18n="r2n">أم عبدالله</strong><small data-i18n="r2c">مكة · الجولات السياحية</small></span></figcaption>
+      </figure>
+      <figure class="review" data-reveal>
+        <div class="stars" aria-label="5/5"><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg></div>
+        <blockquote data-i18n="r3">إجراءات تأمين العاملة كانت سريعة وواضحة، والمتابعة بعد الاستلام ممتازة.</blockquote>
+        <figcaption><span class="avatar">س</span><span><strong data-i18n="r3n">أبو سلطان</strong><small data-i18n="r3c">المدينة · تأمين العمالة</small></span></figcaption>
+      </figure>
+    </div>
+
+    <div class="trust" data-reveal>
+      <span data-i18n="trustLabel">معتمدون لدى:</span>
+      <span class="trust__badge" data-i18n="lic1">السجل التجاري</span>
+      <span class="trust__badge" data-i18n="lic2">منصة مساند</span>
+      <span class="trust__badge" data-i18n="lic3">وزارة السياحة</span>
+      <span class="trust__badge" data-i18n="lic4">الغرفة التجارية</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section section--sand">
+  <div class="container faq-wrap">
+    <header class="section-head" data-reveal>
+      <span class="kicker" data-i18n="faqKicker">الأسئلة الشائعة</span>
+      <h2 data-i18n="faqTitle">عندك سؤال؟</h2>
+    </header>
+    <div class="faq">
+      <details data-reveal><summary data-i18n="fq1">كم يستغرق الرد على طلبي؟</summary><p data-i18n="fa1">نتواصل معك في أسرع وقت خلال ساعات العمل، وغالباً في نفس اليوم.</p></details>
+      <details data-reveal><summary data-i18n="fq2">هل عقود العمالة نظامية؟</summary><p data-i18n="fa2">نعم، جميع العقود موثّقة ونظامية وتحفظ حقوق جميع الأطراف.</p></details>
+      <details data-reveal><summary data-i18n="fq3">هل يمكن تخصيص جولة سياحية؟</summary><p data-i18n="fa3">بالتأكيد، اختر "جولة مخصّصة" في نموذج الطلب وأخبرنا بما تفضّل.</p></details>
+      <details data-reveal><summary data-i18n="fq4">ما المدن التي تخدمونها؟</summary><p data-i18n="fa4">نخدم منطقة الحجاز: جدة، مكة المكرمة، المدينة المنورة والطائف.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact" data-reveal>
+      <div class="contact__text">
+        <span class="kicker kicker--start kicker--light" data-i18n="contKicker">تواصل معنا</span>
+        <h2 data-i18n="contTitle">نحن هنا لخدمتك</h2>
+        <p data-i18n="contText">راسلنا أو اتصل بنا، ويسعدنا الرد على جميع استفساراتك.</p>
+        <div class="hero__cta">
+          <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="btn btn--wa btn--lg"><svg class="icon icon--fill"><use href="#i-wa"/></svg><span data-i18n="pWa">واتساب</span></a>
+          <a href="tel:+966500000000" class="btn btn--ghost btn--lg"><svg class="icon"><use href="#i-phone"/></svg><span data-i18n="pCall">اتصال</span></a>
+        </div>
+      </div>
+      <ul class="contact__list">
+        <li><span class="contact__icon"><svg class="icon"><use href="#i-phone"/></svg></span><span><small data-i18n="lPhone">الجوال</small><a href="tel:+966500000000" dir="ltr">+966 50 000 0000</a></span></li>
+        <li><span class="contact__icon"><svg class="icon"><use href="#i-mail"/></svg></span><span><small data-i18n="lMail">البريد الإلكتروني</small><a href="mailto:info@example.com" dir="ltr">info@example.com</a></span></li>
+        <li><span class="contact__icon"><svg class="icon"><use href="#i-pin"/></svg></span><span><small data-i18n="lAddr">العنوان</small><span data-i18n="addr">جدة، المملكة العربية السعودية</span></span></li>
+        <li><span class="contact__icon"><svg class="icon"><use href="#i-clock"/></svg></span><span><small data-i18n="lHours">ساعات العمل</small><span data-i18n="hours">السبت – الخميس · 9 ص – 10 م</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="#top" class="brand brand--light"><svg class="brand__mark"><use href="#i-logo"/></svg><span class="brand__text"><strong data-i18n="brand">وسام الحجاز</strong><small data-i18n="brandSub">خدمات متكاملة</small></span></a>
+      <p class="footer__about" data-i18n="footAbout">مؤسسة سعودية تقدّم خدمات الصيانة والتشغيل، الجولات السياحية، تأمين العمالة، والاسترداد بجودة وثقة.</p>
+    </div>
+    <div>
+      <h4 data-i18n="footServices">خدماتنا</h4>
+      <ul><li><a href="#services" data-i18n="s1">الصيانة والتشغيل</a></li><li><a href="#tours" data-i18n="s2">الجولات السياحية</a></li><li><a href="#services" data-i18n="s3">تأمين العمالة والعاملات</a></li><li><a href="#services" data-i18n="s4">خدمات الاسترداد</a></li></ul>
+    </div>
+    <div>
+      <h4 data-i18n="footLinks">روابط</h4>
+      <ul><li><a href="#why" data-i18n="navWhy">لماذا نحن</a></li><li><a href="#reviews" data-i18n="navReviews">آراء العملاء</a></li><li><a href="#request" data-i18n="ctaRequest">اطلب خدمة</a></li><li><a href="#contact" data-i18n="navContact">تواصل معنا</a></li></ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year">2026</span> <span data-i18n="brand">وسام الحجاز</span>. <span data-i18n="rights">جميع الحقوق محفوظة.</span></span>
+    <span class="footer__ver">v0.3</span>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp (desktop) -->
+<a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp"><svg class="icon icon--fill"><use href="#i-wa"/></svg></a>
+
+<!-- Mobile action bar -->
+<nav class="mbar" aria-label="إجراءات سريعة">
+  <a href="tel:+966500000000"><svg class="icon"><use href="#i-phone"/></svg><span data-i18n="pCall">اتصال</span></a>
+  <a href="https://wa.me/966500000000" target="_blank" rel="noopener" class="mbar__wa"><svg class="icon icon--fill"><use href="#i-wa"/></svg><span data-i18n="pWa">واتساب</span></a>
+  <a href="#request" class="mbar__main"><svg class="icon"><use href="#i-send"/></svg><span data-i18n="ctaRequest">اطلب خدمة</span></a>
+</nav>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="../../shared/themes.js"></script>
+<script src="../../shared/switcher.js" data-theme="classic"></script>
+</body>
+</html>
